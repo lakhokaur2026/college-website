@@ -1,0 +1,110 @@
+body{
+   font-family: Arial, sans-serif;
+   background-color: white;
+}
+.bar {
+  background: #e31e24;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 15px;
+  height: 40px;
+  white-space: nowrap;
+  overflow: hidden;
+  
+  font-size: 14px;
+}
+
+.left {
+  display: flex;
+  gap: 15px;
+}
+
+.centre:hover{
+  
+  color: blue;
+  flex: 1;
+  text-align: center;
+  font-weight: bold;
+}
+
+.right {
+  background-color: #e31e24;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.pay {
+
+  color: yellow;
+  font-weight: bold;
+}
+.notice{
+    margin: 20px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.notice:hover{
+  color: blue;
+}
+#img{
+    height: 80px ;
+    width: 80px;
+}
+.about{
+    
+    font-size: 15px;
+
+}
+.two{
+    display: flex;
+    align-items: center;
+    
+}
+nav{
+    
+
+    display: flex;
+    padding: 10px;
+    white-space: nowrap;
+}
+.about span{
+  display: inline-block;
+}
+.about span a{
+  color: black;
+  text-decoration: none;
+  display: inline-block;
+  gap: 4px;
+  white-space: nowrap;
+
+
+}
+.about span a:hover{
+  color: blue;
+  font-weight: bold;
+}
+.about a{
+  text-decoration: none;
+  font-size: 12px;
+  color: black;
+}
+.photos{
+  height:800px ;
+  width: 100%;
+  background-size: cover;
+  animation-name: changephoto;
+  background-position: center;
+  animation-fill-mode: forwards;
+  animation-iteration-count: infinite;
+  animation-duration: 20s;
+}
+@keyframes changephoto{
+  0%{background-image: url('photo1.png');}
+  50%{background-image: url('photo2.png');}
+  100%{background-image: url('photo3.png');}
+ 
+}
+
